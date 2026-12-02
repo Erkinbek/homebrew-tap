@@ -3,9 +3,9 @@
 cask "bigtext-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.16.1"
-  sha256 arm:   "afc8b0d6afdc70f79e6ba762fc53acc801cbe61429f31dff0abc86749ed98a37",
-         intel: "3b6c32332e25ac67758e0f06a4b1fd151b6b6ebb79e76607e887610a7e73ea94"
+  version "0.16.2"
+  sha256 arm:   "7cfade15ac94668b2ee316c1eb93609e0b87e30198adf804a46f221652a135e8",
+         intel: "b007880da0390199761f8d4afa9c6fbb65c8ac79775a99fc9c642cb17ededfc6"
 
   url "https://github.com/Erkinbek/bigtext/releases/download/v#{version}/bigtext-macos-#{arch}.app.zip"
   name "BigText"
