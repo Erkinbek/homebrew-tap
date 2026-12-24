@@ -4,24 +4,24 @@
 class Bigtext < Formula
   desc "Text editor for huge files that never loads them into memory"
   homepage "https://erkinbek.github.io/bigtext/"
-  version "0.27.0"
+  version "0.27.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Erkinbek/bigtext/releases/download/v#{version}/bigtext-macos-arm64.tar.gz"
-      sha256 "09bc6f455c82a0a53cb6e844b87f91ce75fc4f77479cd6e01c2fd95fecc1b4c5"
+      sha256 "813e9a6fbf4722f3046a125a8b347449100a2c6afa030946129602a0dd8f3305"
     end
     on_intel do
       url "https://github.com/Erkinbek/bigtext/releases/download/v#{version}/bigtext-macos-x64.tar.gz"
-      sha256 "4e9bc3f8d68b26882f3de4ecad21e3268665aa06a44022234204bd05b3970aee"
+      sha256 "b2074aadd009dadb4bfd525c807d32d755d8a527e6e777c3183ecadf26a279b6"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Erkinbek/bigtext/releases/download/v#{version}/bigtext-linux-x64.tar.gz"
-      sha256 "85ee75cf92b473009f3d48e3fb75f40f1378216c004006ec0b9a8e46f6f91367"
+      sha256 "5bb29fcb320579b8b687c5f94cf099d3a3d0ef941eaa342712849739dc213643"
     end
   end
 
